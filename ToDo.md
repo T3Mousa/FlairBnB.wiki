@@ -1,0 +1,1 @@
+Require authentication from user
