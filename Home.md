@@ -1,1 +1,1 @@
-Welcome to the AirBnB API documentation wiki!
+Welcome to the FlairBnB API documentation wiki!
